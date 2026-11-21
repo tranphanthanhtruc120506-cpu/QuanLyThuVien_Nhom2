@@ -5,7 +5,7 @@
 @section('content')
 <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
     <div>
-        <h1 class="font-serif display-6 fw-bold mb-1">Quản Lý Toàn Bộ Phiếu Mượn</h1>
+        <h1 class="font-serif display-6 fw-bold mb-1">Quản Lý Phiếu Mượn</h1>
         <p class="text-muted mb-0">Theo dõi, phê duyệt, từ chối và xác nhận thu hồi sách từ độc giả.</p>
     </div>
     <a href="{{ route('admin.dashboard') }}" class="btn btn-outline-secondary rounded-pill px-3">
